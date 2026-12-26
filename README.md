@@ -188,3 +188,7 @@ Two macOS quirks the scraper works around, both easy to reintroduce:
 It is JXA rather than AppleScript because AppleScript's parser rejects forms
 needed here (`cell 1`, `static text 1`, loop variables as element specifiers),
 and silently fails to dereference elements outside a `tell` block.
+
+## Local copy
+
+The `screentime.db` on my computer is a snapshot of the server's, taken on 2026-12-27.
